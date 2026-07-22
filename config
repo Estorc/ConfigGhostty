@@ -74,7 +74,7 @@ custom-shader = shaders/in-game-crt.glsl
 
 # # Empty values are used to reset config keys to default.
 # key =
-#
+# 
 # # Some config options have unique syntaxes for their value,
 # # which is explained in the docs for that config option.
 # # Just for example:
