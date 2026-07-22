@@ -1,0 +1,61 @@
+/*
+debug: env GTK_DEBUG=interactive ghostty
+https://docs.gtk.org/gtk4/css-overview.html
+https://docs.gtk.org/gtk4/css-properties.html
+*/
+
+.top-bar {
+  background-color: #1a1a1ad0;
+} 
+.top-bar > windowhandle {
+  background-color: transparent;
+} 
+
+headerbar {
+  height: 24px;
+  padding: 0;
+  margin: 0;
+  background-color: transparent;
+}
+
+tabbar {
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+}
+
+tabbar .horizontal {  
+  background-color: transparent;
+
+}
+
+tabbar tabbox {
+  margin: 0;
+  padding: 0;
+  min-height: 5px;
+  background-color: transparent;
+  font-family: JetBrainsMono Nerd Font, monospace;
+  font-weight: bold;
+}
+
+tabbar tabbox tabboxchild {
+  border-radius: 0;
+}
+
+tabbar tabbox tab {
+  margin: 0;
+  padding: 0;
+  color: #9ca3af;
+  border-radius: 0;
+  min-height: 10px;
+}
+
+tabbar tabbox tab:selected {
+  background-color: #ffffff05;
+  border-bottom: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+tabbar tabbox tab label {
+  font-size: 13px;
+}
